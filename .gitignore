@@ -1,0 +1,16 @@
+# Compiled binaries and build directories
+build/
+bin/
+*.out
+*.exe
+*.o
+*.obj
+
+# Debug files
+*.dSYM/
+*.pdb
+
+# Temporary files
+*.tmp
+*.swp
+*~
